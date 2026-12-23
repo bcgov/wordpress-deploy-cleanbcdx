@@ -7,6 +7,8 @@ on:
         description: 'Image tag from Docker'
         required: true
         default: '6.4.1-php8.0-fpm-alpine'
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
